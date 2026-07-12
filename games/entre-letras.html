@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entre letras — Juegos Locos</title>
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/games.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo-link" href="../index.html">
+      <span class="asterisco"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span>
+      <span class="marca">Juegos Locos</span>
+    </a>
+  </div>
+</header>
+
+<section class="juego-header">
+  <div class="container">
+    <a class="volver" href="../index.html">&larr; volver al catálogo</a>
+    <span class="numeracion"><span class="n-actual">06</span><span class="n-total">/08</span></span>
+    <h1>Entre <span class="subrayado">letras</span></h1>
+    <p class="juego-header__consigna">Adiviná la frase letra por letra antes de que se llene el mate. Seis yerbas de margen, ni una más.</p>
+  </div>
+</section>
+
+<main class="juego-main">
+  <div class="container juego-layout">
+    <div class="tablero-wrap" style="text-align:center;">
+      <div id="mate-svg" style="width:160px;margin:0 auto 1.5rem;"></div>
+      <div id="frase" style="font-family:var(--f-display);font-size:1.8rem;letter-spacing:.12em;margin-bottom:2rem;word-break:break-word;"></div>
+      <div id="teclado" class="teclado"></div>
+      <div class="mensaje-final" id="mensaje-final">
+        <h3 id="titulo-final"></h3>
+        <p id="texto-final"></p>
+        <button class="btn" onclick="location.reload()">Jugar de nuevo</button>
+      </div>
+    </div>
+    <aside class="panel-lateral">
+      <h3>Pista</h3>
+      <p id="pista" style="font-size:.9rem;"></p>
+      <div class="estado-juego">
+        <div class="stat">Yerbas<b id="stat-fallos">0/6</b></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<script src="../js/main.js"></script>
+<script src="js/entre-letras.js"></script>
+</body>
+</html>

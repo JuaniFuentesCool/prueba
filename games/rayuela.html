@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Rayuela — Juegos Locos</title>
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/games.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo-link" href="../index.html">
+      <span class="asterisco"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span>
+      <span class="marca">Juegos Locos</span>
+    </a>
+  </div>
+</header>
+
+<section class="juego-header">
+  <div class="container">
+    <a class="volver" href="../index.html">&larr; volver al catálogo</a>
+    <span class="numeracion"><span class="n-actual">07</span><span class="n-total">/08</span></span>
+    <h1>La <span class="subrayado">rayuela</span></h1>
+    <p class="juego-header__consigna">Tirá la piedra al casillero que sigue y respondé la pregunta. Si acertás, avanzás. Si te equivocás, la piedra se queda donde está. Diez casilleros hasta el cielo.</p>
+  </div>
+</section>
+
+<main class="juego-main">
+  <div class="container juego-layout">
+    <div class="tablero-wrap" style="display:flex;justify-content:center;">
+      <div id="tablero-rayuela"></div>
+    </div>
+    <aside class="panel-lateral">
+      <div class="estado-juego">
+        <div class="stat">Casillero<b id="stat-casillero">1</b></div>
+        <div class="stat">Total<b>10</b></div>
+      </div>
+      <div id="pregunta-cont">
+        <h3 id="pregunta-texto"></h3>
+        <div id="opciones" style="display:flex;flex-direction:column;gap:.5rem;"></div>
+      </div>
+      <div class="mensaje-final" id="mensaje-final">
+        <h3>¡Llegaste al cielo!</h3>
+        <p>Diez de diez, como en la vereda de antes.</p>
+        <button class="btn" onclick="location.reload()">Jugar de nuevo</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<script src="../js/main.js"></script>
+<script src="js/rayuela.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juegos Locos — jugamos como antes</title>
+<meta name="description" content="Juegos de ingenio con raíz argentina, descontextualizados: sopa de letras, crucigrama, panal de letras, rayuela y más.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo-link" href="index.html">
+      <span class="asterisco asterisco--girando">
+        <svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg>
+      </span>
+      <span class="marca">Juegos Locos</span>
+    </a>
+    <nav>
+      <ul class="nav-principal">
+        <li><a href="#jugables">Jugar</a></li>
+        <li><a href="#proximamente">Próximamente</a></li>
+        <li><a href="#sistema">De qué se trata</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="hero__eyebrow"><span class="etiqueta etiqueta--amarilla">Temporada 01</span></p>
+      <h1>J<span class="asterisco" style="width:.75em;height:.75em;vertical-align:-0.05em;"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span>GAMOS <span class="subrayado">COMO ANTES</span>,<br>PENSAMOS <span class="circulo">DISTINTO</span>.</h1>
+      <p class="hero__bajada">Una colección de juegos de ingenio con memoria de barrio: la tipología de siempre —crucigramas, sopas de letras, rayuelas— reescrita con frases que evocan otra época y un sistema gráfico propio. Nada es lo que parece a primera vista.</p>
+      <p style="margin-top:2rem;"><a class="btn" href="#jugables">Elegir un juego <span class="flecha flecha--rot-15"><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M2 12h34M26 4l10 8-10 8"/></svg></span></a></p>
+    </div>
+  </section>
+
+  <section class="seccion" id="jugables">
+    <div class="container">
+      <div class="seccion__titulo">
+        <h2>Jugá ahora</h2>
+        <span class="nota-marginal">ocho juegos, listos y curados</span>
+      </div>
+      <div class="grilla-juegos">
+
+        <a class="card-juego" href="games/sopa-de-letras.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">01</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="3" fill="none"><rect x="15" y="15" width="70" height="70"/><line x1="15" y1="38" x2="85" y2="38"/><line x1="15" y1="61" x2="85" y2="61"/><line x1="38" y1="15" x2="38" y2="85"/><line x1="61" y1="15" x2="61" y2="85"/></g><rect x="38" y="15" width="23" height="23" fill="#CE0000"/></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Sopa de letras</h3>
+            <p class="card-juego__frase">Ocho palabras de siempre, escondidas entre letras de relleno.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/crucigrama.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">02</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="3" fill="none"><rect x="10" y="10" width="80" height="80"/></g><g stroke="#000" stroke-width="2"><line x1="10" y1="30" x2="90" y2="30"/><line x1="10" y1="50" x2="90" y2="50"/><line x1="10" y1="70" x2="90" y2="70"/><line x1="30" y1="10" x2="30" y2="90"/><line x1="50" y1="10" x2="50" y2="90"/><line x1="70" y1="10" x2="70" y2="90"/></g><rect x="50" y="30" width="20" height="20" fill="#000"/><rect x="10" y="70" width="20" height="20" fill="#000"/></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Crucigrama</h3>
+            <p class="card-juego__frase">Domingo, mate y cuatro pistas que huelen a barrio.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/palabra-oculta.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">03</span></span>
+            <svg viewBox="0 0 100 100"><g fill="none" stroke="#000" stroke-width="3"><rect x="8" y="35" width="16" height="16"/><rect x="28" y="35" width="16" height="16" fill="#CE0000" stroke="#CE0000"/><rect x="48" y="35" width="16" height="16"/><rect x="68" y="35" width="16" height="16"/></g></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Palabra oculta</h3>
+            <p class="card-juego__frase">Cinco letras, seis intentos, una palabra bien nuestra.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/criptograma.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">04</span></span>
+            <svg viewBox="0 0 100 100"><text x="50" y="45" font-size="30" text-anchor="middle" font-family="monospace" font-weight="bold">%&amp;</text><text x="50" y="78" font-size="30" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#CE0000">AB</text></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Criptograma</h3>
+            <p class="card-juego__frase">Un refrán de la abuela, cifrado letra por letra.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/panal-de-letras.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">05</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="3" fill="none"><polygon points="50,15 78,32 78,68 50,85 22,68 22,32"/></g><polygon points="50,38 62,45 62,55 50,62 38,55 38,45" fill="#CE0000"/></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Panal de letras</h3>
+            <p class="card-juego__frase">Siete letras, una obligatoria, todas las palabras que encuentres.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/entre-letras.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">06</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="4" fill="none"><path d="M30 85 Q30 55 45 55 Q60 55 60 40"/><ellipse cx="60" cy="30" rx="14" ry="12"/></g><rect x="46" y="42" width="28" height="18" fill="#CE0000"/></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>Entre letras</h3>
+            <p class="card-juego__frase">Adiviná la frase antes de que se llene el mate.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/rayuela.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">07</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="3" fill="none"><rect x="38" y="8" width="24" height="24"/><rect x="38" y="32" width="24" height="24"/><rect x="14" y="56" width="24" height="24"/><rect x="62" y="56" width="24" height="24" fill="#CE0000"/></g></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>La rayuela</h3>
+            <p class="card-juego__frase">Preguntas de la vereda: tirá la piedra y avanzá al cielo.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+        <a class="card-juego" href="games/telar.html">
+          <div class="card-juego__top">
+            <span class="numeracion card-juego__num"><span class="n-actual">08</span></span>
+            <svg viewBox="0 0 100 100"><g stroke="#000" stroke-width="3"><line x1="15" y1="15" x2="15" y2="85"/><line x1="35" y1="15" x2="35" y2="85"/><line x1="55" y1="15" x2="55" y2="85"/><line x1="75" y1="15" x2="75" y2="85"/><line x1="10" y1="30" x2="90" y2="30" stroke="#CE0000"/><line x1="10" y1="55" x2="90" y2="55" stroke="#CE0000"/><line x1="10" y1="70" x2="90" y2="70" stroke="#CE0000"/></g></svg>
+          </div>
+          <div class="card-juego__body">
+            <h3>El telar</h3>
+            <p class="card-juego__frase">Memoria de a pares: tejé las cartas iguales.</p>
+            <span class="etiqueta etiqueta--roja card-juego__estado">Jugalo ahora</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="proximamente" style="background:rgba(0,0,0,0.03);">
+    <div class="container">
+      <div class="seccion__titulo">
+        <h2>Próximamente</h2>
+        <span class="nota-marginal">se vienen sumando de a poco</span>
+      </div>
+      <div class="grilla-juegos">
+        <div class="card-juego card-juego--proximamente"><div class="card-juego__top"><span class="numeracion card-juego__num"><span class="n-actual">09</span></span></div><div class="card-juego__body"><h3>El truco</h3><p class="card-juego__frase">Envido, falta envido y mucho bluff, adaptado a la web.</p><span class="etiqueta">Prontito</span></div></div>
+        <div class="card-juego card-juego--proximamente"><div class="card-juego__top"><span class="numeracion card-juego__num"><span class="n-actual">10</span></span></div><div class="card-juego__body"><h3>La payana</h3><p class="card-juego__frase">Los cinco huesitos, de nuevo en acción.</p><span class="etiqueta">Prontito</span></div></div>
+        <div class="card-juego card-juego--proximamente"><div class="card-juego__top"><span class="numeracion card-juego__num"><span class="n-actual">11</span></span></div><div class="card-juego__body"><h3>El sapo</h3><p class="card-juego__frase">Puntería de club de barrio, versión de escritorio.</p><span class="etiqueta">Prontito</span></div></div>
+        <div class="card-juego card-juego--proximamente"><div class="card-juego__top"><span class="numeracion card-juego__num"><span class="n-actual">12</span></span></div><div class="card-juego__body"><h3>Carrera de la sortija</h3><p class="card-juego__frase">A caballo o a click: ensartar sin frenar.</p><span class="etiqueta">Prontito</span></div></div>
+        <div class="card-juego card-juego--proximamente"><div class="card-juego__top"><span class="numeracion card-juego__num"><span class="n-actual">13</span></span></div><div class="card-juego__body"><h3>El trompo</h3><p class="card-juego__frase">Enroscar, tirar y ver cuánto baila.</p><span class="etiqueta">Prontito</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="sistema">
+    <div class="container">
+      <div class="franja-contexto">
+        <div>
+          <h2>De qué se trata <span class="asterisco"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span></h2>
+          <p>Agarramos los juegos que ya conocías —los de <span class="subrayado">La Nación Juegos</span>, los del recreo, los de la vereda— y los <span class="circulo circulo--red">descontextualizamos</span>: mismas reglas, otro sistema gráfico, frases que evocan una época puntual. Cada tablero tiene detrás una frase pensada, no un relleno al azar.</p>
+          <p class="nota-marginal" style="margin-top:2rem;">→ marcos, subrayados, flechas y numeraciones: el mismo lenguaje en cada juego.</p>
+        </div>
+        <div class="marco">
+          <p style="margin:0;"><span class="etiqueta etiqueta--amarilla">Isotipo</span></p>
+          <div style="width:120px;margin:1.5rem auto;">
+            <img src="assets/logo.svg" alt="Asterisco, isotipo de Juegos Locos">
+          </div>
+          <p style="text-align:center;font-size:.9rem;">Un asterisco: la nota al pie que cambia el sentido de todo lo anterior.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="asterisco"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span>
+    <span>Juegos Locos — jugamos como antes.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

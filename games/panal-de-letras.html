@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panal de letras — Juegos Locos</title>
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/games.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo-link" href="../index.html">
+      <span class="asterisco"><svg viewBox="0 0 200 200"><g stroke="currentColor" stroke-width="18" stroke-linecap="square"><line x1="100" y1="20" x2="100" y2="150"/><line x1="35" y1="60" x2="165" y2="150"/><line x1="165" y1="60" x2="35" y2="150"/></g></svg></span>
+      <span class="marca">Juegos Locos</span>
+    </a>
+  </div>
+</header>
+
+<section class="juego-header">
+  <div class="container">
+    <a class="volver" href="../index.html">&larr; volver al catálogo</a>
+    <span class="numeracion"><span class="n-actual">05</span><span class="n-total">/08</span></span>
+    <h1>Panal de <span class="subrayado">letras</span></h1>
+    <p class="juego-header__consigna">Siete letras, una en el centro <span class="etiqueta etiqueta--amarilla">obligatoria</span>. Formá todas las palabras de 4 letras o más que puedas, usando cada letra solo tantas veces como aparece.</p>
+  </div>
+</section>
+
+<main class="juego-main">
+  <div class="container juego-layout">
+    <div class="tablero-wrap">
+      <div class="panal">
+        <div class="panal-hex-wrap" id="panal-hex"></div>
+        <input id="input-palabra" class="input-palabra" type="text" placeholder="ESCRIBÍ ACÁ" autocomplete="off">
+        <div>
+          <button class="btn" id="btn-enviar">Enviar</button>
+          <button class="btn btn--outline" id="btn-borrar">Borrar</button>
+        </div>
+      </div>
+      <div class="mensaje-final" id="mensaje-final">
+        <h3>¡Encontraste todas!</h3>
+        <p>Le sacaste el jugo al panal entero.</p>
+      </div>
+    </div>
+    <aside class="panel-lateral">
+      <div class="estado-juego">
+        <div class="stat">Encontradas<b id="stat-encontradas">0</b></div>
+        <div class="stat">Total<b id="stat-total">0</b></div>
+      </div>
+      <h3>Tus palabras</h3>
+      <div id="lista-encontradas" class="lista-encontradas"></div>
+      <p class="nota-marginal">todas están en nuestro banco de palabras, no en el diccionario entero.</p>
+    </aside>
+  </div>
+</main>
+
+<script src="../js/main.js"></script>
+<script src="js/panal.js"></script>
+</body>
+</html>

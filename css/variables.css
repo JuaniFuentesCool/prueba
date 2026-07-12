@@ -1,0 +1,71 @@
+/* ===========================================================
+   JUEGOS LOCOS — Sistema de diseño
+   Paleta, tipografía y tokens base.
+   =========================================================== */
+
+@font-face {
+  font-family: 'Korolev';
+  src: url('../fonts/Korolev-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Korolev';
+  src: url('../fonts/Korolev-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Unageo';
+  src: url('../fonts/Unageo-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Unageo';
+  src: url('../fonts/Unageo-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+/* Nota para VS Code: si tenés los archivos licenciados de Korolev y Unageo,
+   copialos a /fonts con estos nombres exactos y se activan solos.
+   Mientras tanto el stack cae a Oswald / Space Grotesk (Google Fonts, ya linkeadas en el <head>). */
+
+:root{
+  /* ---- Paleta ---- */
+  --cream:  #FEFCEA;
+  --red:    #CE0000;
+  --yellow: #FFE201;
+  --pink:   #EB589B;
+  --black:  #000000;
+
+  --cream-rgb: 254,252,234;
+  --red-rgb: 206,0,0;
+
+  /* ---- Tipografía ---- */
+  --f-display: 'Korolev', 'Oswald', 'Arial Narrow', sans-serif;
+  --f-body: 'Unageo', 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+
+  /* ---- Escala tipográfica ---- */
+  --fs-hero: clamp(2.8rem, 7vw, 6.5rem);
+  --fs-h1: clamp(2rem, 4.5vw, 3.4rem);
+  --fs-h2: clamp(1.5rem, 3vw, 2.2rem);
+  --fs-h3: clamp(1.1rem, 2vw, 1.4rem);
+  --fs-body: 1.05rem;
+  --fs-small: 0.85rem;
+
+  /* ---- Espaciado ---- */
+  --sp-1: 0.4rem;
+  --sp-2: 0.8rem;
+  --sp-3: 1.6rem;
+  --sp-4: 2.6rem;
+  --sp-5: 4.5rem;
+
+  /* ---- Bordes / marcos ---- */
+  --line: 3px;
+  --line-thin: 1.5px;
+  --radius: 2px; /* casi nada — el sistema es de recorte, no de esquinas suaves */
+
+  --shadow-marco: 6px 6px 0 var(--black);
+  --shadow-marco-sm: 4px 4px 0 var(--black);
+}
