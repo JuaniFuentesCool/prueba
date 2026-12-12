@@ -1,0 +1,67 @@
+/* =========================================================================
+   ATLAS v15 · identidad nueva sobre la interfaz de la "última clase"
+   No cambia ningún botón ni recorrido: cambia la piel y el ritmo.
+   · Paleta: violeta #796ba9 · verde #4fa86d · celeste #36b1e7 · amarillo #f5e444
+   · Títulos: PP Right Grotesk Light (también los gigantes y Norte)
+   · Píldoras de borde gris fino; tarjetas redondeadas; hover amarillo
+   · Títulos siempre a la izquierda; menos scroll
+   ========================================================================= */
+@font-face{font-family:"ATLAS Titulo";src:local("PP Right Grotesk Light"),url(../fonts/PPRightGrotesk-Light.otf) format("opentype");font-weight:100 400;font-display:swap}
+@font-face{font-family:"ATLAS Titulo";src:local("PP Right Grotesk Medium"),url(../fonts/PPRightGrotesk-Medium.otf) format("opentype");font-weight:500 900;font-display:swap}
+:root{
+  --ciudadanos:#796ba9;--publico:#4fa86d;--privado:#36b1e7;--acento:#f5e444;
+  --display:"ATLAS Titulo","Neue Montreal","Inter Tight",sans-serif!important;
+  --compact:"ATLAS Titulo","Inter Tight",sans-serif!important;--narrow:"ATLAS Titulo","Inter Tight",sans-serif!important;
+  --wide:"ATLAS Titulo","Inter Tight",sans-serif!important;--norte:"ATLAS Titulo","Inter Tight",sans-serif!important;
+  --sans:"Neue Montreal","Inter Tight",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --pl:#6f6f6a;--ease15:cubic-bezier(.2,.8,.2,1);
+}
+body[data-perfil="publico"]{--mirada:#4fa86d}
+
+/* ---------- Títulos: light, sin negritas comprimidas ---------- */
+h1,h2,h3,.ar-title,.u-title,.u-doors-title,.nt-h,.istep h2,.step h2,.city-hello h2,.ev-h h3,.op-sec-h h2,.cpt-h h2{font-family:var(--display)!important;font-weight:300!important;letter-spacing:-.03em!important}
+.v11-giant,.v11-giant.serif,.v11-giant.serif small{font-family:"ATLAS Titulo",sans-serif!important;font-weight:300!important;font-style:normal!important;letter-spacing:-.045em!important;line-height:.86!important}
+.norte-btn em,.v11-norte,.nt h1 span,.nt-hero h1 span{font-family:"ATLAS Titulo",sans-serif!important;font-style:normal!important;font-weight:300!important}
+.ev-n,.op-n,.step .num{font-weight:300!important}
+.istep h2{font-size:clamp(34px,4vw,62px)!important;line-height:.98!important}
+.chapter h3,.ar-card b,.lcard h3,.fx-tile b{font-weight:400!important}
+
+/* ---------- Resaltado único: franja amarilla ---------- */
+.kicker{background:linear-gradient(var(--acento),var(--acento)) 0 55%/100% 80% no-repeat!important;padding:0 .3em!important;border:0!important;border-radius:0!important;color:#111!important}
+
+/* ---------- Píldoras ---------- */
+.btn,.btn.ghost,.chip,.mpill,.zoom-ctrl button,.linkbtn.pill,.sections button,.subnav button,.ar-tabs button,.cmp-btn,.norte-btn{border:1.2px solid var(--pl)!important;border-radius:999px!important;box-shadow:none!important;transition:background .2s,transform .25s var(--ease15),translate .25s var(--ease15)!important}
+.btn,.btn.ghost,.chip,.mpill,.zoom-ctrl button{background:#fff!important;color:#111!important}
+.btn:hover,.btn.ghost:hover,.chip:hover,.mpill:hover,.zoom-ctrl button:hover,.cmp-btn:hover,.norte-btn:hover{background:var(--acento)!important;color:#111!important}
+.chip.on,.mpill.on{background:var(--acento)!important;border-color:#c9b92a!important}
+.btn::after,.btn.ghost::after{display:none!important}
+
+/* ---------- Tarjetas: redondeadas, hover amarillo ---------- */
+.ar-card,.half,.lcard,.fx-tile,.cx-card,.rc-card,.pb-card,.fl-card,.pv-card,.nz-card,.eq-card,.ev-card,.chapter,.nt-does li,.op-kpis > div,.nm-c{border-radius:20px!important}
+.ar-card,.lcard,.fx-tile,.cx-card,.rc-card,.pb-card,.fl-card,.pv-card,.nz-card,.eq-card,.ev-card,.nt-does li,.op-kpis > div,.nm-c{transition:transform .3s var(--ease15),background-color .25s,box-shadow .3s var(--ease15)!important}
+:is(.ar-card,.lcard,.fx-tile,.cx-card,.rc-card,.pb-card,.fl-card,.pv-card,.nz-card,.eq-card,.ev-card,.nt-does li,.op-kpis > div,.nm-c):hover{transform:translateY(-4px)!important;box-shadow:0 10px 0 -6px var(--acento)!important}
+.ar-card:hover{background-color:#fffbe0!important}
+.half{border-radius:22px!important;transition:background .25s,transform .3s var(--ease15)!important}
+.half:hover{transform:translateY(-4px)}
+.chapter{border:1.2px solid var(--pl)!important;box-shadow:none!important}
+.chapter .stat{border-radius:999px!important;border:1.2px solid var(--pl)!important;background:#fff!important}
+.chapter .stat:hover{background:#fffbe0!important}
+#minimap{border-radius:20px!important}
+.ficha:hover,.op-row:hover,.lrow:hover{background-color:#fffbe0!important}
+
+/* ---------- Títulos siempre a la izquierda (antes se alternaban) ---------- */
+.ev-sec:nth-of-type(even) .ev-h,.op-sec:nth-of-type(even) .op-sec-h,.cp-sec:nth-of-type(even) .op-sec-h{width:auto!important;margin-left:0!important;text-align:left!important}
+.ev-sec:nth-of-type(even) .ev-h h3::after,.op-sec:nth-of-type(even) .op-sec-h h2::after,.cp-sec:nth-of-type(even) .op-sec-h h2::after{margin-left:0!important}
+.rv15{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .8s var(--ease15)}
+.rv15.in15{opacity:1;transform:none}
+
+/* ---------- Menos scroll ---------- */
+.iscroll{height:480vh!important}
+.ar-dots{height:120vh!important}
+@media (max-width:760px){.ar-dots{height:110vh!important}}
+@media (min-width:761px){#park .chapters > .chapter{margin-bottom:30vh!important}#park .chapters > .chapter:last-child{margin-bottom:10vh!important}}
+@media (max-width:760px){#park .chapters > .chapter{margin-bottom:22svh!important}}
+
+/* ---------- Círculos vivos ---------- */
+#intro-svg circle,.ar-dots-svg circle,#op-map circle,.cmp-map circle{transition:fill .2s,fill-opacity .2s}
+.u-actor circle{transition:fill-opacity .25s}
